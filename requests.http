@@ -1,0 +1,13 @@
+
+### Listar contas
+GET http://localhost:8080/api/contas
+
+###
+
+### Depositar 500 reais
+POST http://localhost:8080/api/contas/depositar?valor=500
+
+###
+
+### Sacar 200 reais
+POST http://localhost:8080/api/contas/sacar?valor=200

@@ -1,0 +1,8 @@
+
+package br.com.bytebank.api.repository;
+
+import br.com.bytebank.api.model.Conta;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface ContaRepository extends JpaRepository<Conta, Long> {
+}
